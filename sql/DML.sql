@@ -59,9 +59,9 @@ INSERT INTO FitnessClass
 VALUES
 (1, 'Morning Yoga', 2, 2, '2026-11-10 09:00:00', '2026-11-10 10:00:00', 15, 'Completed'),
 (2, 'Cardio Blast', 3, 3, '2026-11-12 10:00:00', '2026-11-12 11:00:00', 25, 'Completed'),
-(3, 'Strength Basics', 1, 1, '2026-11-20 14:00:00', '2026-11-20 15:00:00', 20, 'Scheduled'),
-(4, 'Pilates Flow', 4, 1, '2026-11-21 11:00:00', '2026-11-21 12:00:00', 20, 'Scheduled'),
-(5, 'Full Body Workout', 5, 5, '2026-11-22 13:00:00', '2026-11-22 14:00:00', 12, 'Scheduled');
+(3, 'Strength Basics', 1, 1, '2026-12-08 14:00:00', '2026-12-08 15:00:00', 20, 'Scheduled'),
+(4, 'Pilates Flow', 4, 1, '2026-12-11 11:00:00', '2026-12-11 12:00:00', 20, 'Scheduled'),
+(5, 'Full Body Workout', 5, 5, '2026-12-12 16:00:00', '2026-12-12 17:00:00', 12, 'Scheduled');
 
 
 -- 7. ClassRegistration
