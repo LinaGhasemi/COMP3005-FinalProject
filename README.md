@@ -112,4 +112,4 @@ The Administrator role can be accessed directly from the main menu.
 
 ## Demonstration Video
 
-Video link: To be added
+Video link: https://youtu.be/sdPnGqqgKuw
